@@ -1,4 +1,4 @@
-# **CHIRAG SHETTY**
+# Chirag Shetty — Portfolio
 
 A personal portfolio showcasing my projects, skills, and work in QA automation.
 
